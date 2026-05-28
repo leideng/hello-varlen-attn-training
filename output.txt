@@ -1,0 +1,4 @@
+cu_seq: tensor([  0,  32,  47,  64,  92, 103, 128, 168, 177, 192], device='cuda:0',
+       dtype=torch.int32), max_len: 40
+output shape: torch.Size([3, 64, 128])
+
